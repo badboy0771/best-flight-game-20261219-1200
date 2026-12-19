@@ -5,3 +5,5 @@ out/
 transcripts.tar.gz
 *.log
 shots.mjs
+prompt.txt
+muse-usage.jsonl
